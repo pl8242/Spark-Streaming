@@ -6,4 +6,6 @@
 6. Настраиваем python в VS Code ![python](Screenshot/python.jpg)
 7. Запускаем генерацию, файл ![producer](file/producer.py)
 8. Запускаем файл join в потоке записей во второй вкладке PowerShell ![join](file/structure_streaming_kafka.py) ![консоль](Screenshot/01_Static_Stream_JOIN.jpg)
-9. Агрегация результата ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
+9. Агрегация результата
+    ![подсчет](file/structure_streaming_aggregation.py)
+    ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
