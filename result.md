@@ -5,4 +5,4 @@
 5. Создаём топик netology-spark ![топик](Screenshot/топик.jpg)
 6. Настраиваем python в VS Code ![python](Screenshot/python.jpg)
 7. Консоль ![консоль](Screenshot/01_Static_Stream_JOIN.jpg)
-8. Агрегация ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
+8. Агрегация результата ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
