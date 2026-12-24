@@ -5,5 +5,5 @@
 5. Создаём топик netology-spark ![топик](Screenshot/топик.jpg)
 6. Настраиваем python в VS Code ![python](Screenshot/python.jpg)
 7. Запускаем генерацию, файл ![producer](file/producer.py)
-8. Консоль ![консоль](Screenshot/01_Static_Stream_JOIN.jpg)
+8. Запускаем файл join в потоке записей во второй вкладке PowerShell ![join](file/structure_streaming_kafka.py) ![консоль](Screenshot/01_Static_Stream_JOIN.jpg)
 9. Агрегация результата ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
