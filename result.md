@@ -3,3 +3,4 @@
 3. VS Code создаём compose.yaml ![compose.yaml](file/compose.yaml)
 4. Скачиваем и запускаем Kafka ![kafka](Screenshot/kafka.jpg) , ![docker](Screenshot/docker.jpg)
 5. Создаём топик netology-spark ![топик](Screenshot/топик.jpg)
+6. Настраиваем python в VS Code ![python](Screenshot/python.jpg)
