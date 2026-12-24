@@ -9,3 +9,4 @@
 9. Агрегация результата
     ![подсчет](file/structure_streaming_aggregation.py)
     ![Агрегация](Screenshot/02_Stream_Aggregation.jpg)
+10. Обязательно завершаем процессы и работу докера
