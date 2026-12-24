@@ -1,1 +1,1 @@
-Проверка окружения Screenshot/Screenshot_проверка окружения.jpg
+![Проверка окружения](Screenshot/Screenshot_проверка_окружения.jpg)
